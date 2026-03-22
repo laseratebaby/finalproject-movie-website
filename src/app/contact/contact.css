@@ -1,0 +1,126 @@
+
+body{
+background:#0b0b0b;
+position:relative;
+overflow-x:hidden;
+font-family:Arial, Helvetica, sans-serif;
+color:#fff;
+}
+
+
+.left-design{
+position:fixed;
+width:400px;
+height:400px;
+background:radial-gradient(circle, rgba(229,9,20,0.4), transparent 70%);
+border-radius:50%;
+top:100px;
+left:-150px;
+filter:blur(80px);
+animation:float1 8s ease-in-out infinite;
+z-index:-1;
+}
+
+
+.right-design{
+position:fixed;
+width:450px;
+height:450px;
+background:radial-gradient(circle, rgba(0,0,255,0.3), transparent 70%);
+border-radius:50%;
+bottom:80px;
+right:-180px;
+filter:blur(90px);
+animation:float2 10s ease-in-out infinite;
+z-index:-1;
+}
+
+
+@keyframes float1{
+0%{transform:translateY(0);}
+50%{transform:translateY(-30px);}
+100%{transform:translateY(0);}
+}
+
+@keyframes float2{
+0%{transform:translateY(0);}
+50%{transform:translateY(30px);}
+100%{transform:translateY(0);}
+}
+
+
+.contact-card{
+background:rgba(20,20,20,0.9);
+backdrop-filter:blur(12px);
+padding:35px;
+border-radius:15px;
+box-shadow:0 15px 40px rgba(0,0,0,0.7);
+transition:0.35s;
+border:1px solid rgba(255,255,255,0.1);
+}
+
+.contact-card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 50px rgba(0,0,0,0.9);
+}
+
+
+.contact-title{
+font-weight:700;
+color:#e50914;
+letter-spacing:1px;
+}
+
+
+.form-label{
+color:#ddd;
+font-size:14px;
+}
+
+
+.form-control{
+border-radius:10px;
+padding:12px;
+border:1px solid #555;
+background:#2a2a2a;   
+color:#fff;
+transition:0.3s;
+}
+
+
+.form-control::placeholder{
+color:#bbb;
+}
+
+
+.form-control:focus{
+border-color:#e50914;
+box-shadow:0 0 8px rgba(229,9,20,0.4);
+background:#2a2a2a;
+color:#fff;
+}
+
+
+.contact-btn{
+background:#e50914;
+border:none;
+border-radius:10px;
+padding:12px;
+font-weight:600;
+color:white;
+transition:0.3s;
+letter-spacing:0.5px;
+}
+
+
+.contact-btn:hover{
+background:#b20710;
+box-shadow:0 10px 25px rgba(229,9,20,0.6);
+transform:translateY(-2px);
+}
+
+
+.form-label i{
+margin-right:6px;
+color:#e50914;
+}

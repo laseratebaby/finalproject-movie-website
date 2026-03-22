@@ -1,0 +1,45 @@
+
+.custom-navbar{
+    background: linear-gradient(90deg,#0f2027,#203a43,#2c5364);
+    padding: 12px 0;
+}
+
+
+.logo-box{
+    background: #ffffff;
+    color: #2c5364 !important;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+.nav-link{
+    color: #fff !important;
+    font-weight: 500;
+    margin-left: 15px;
+    position: relative;
+    transition: 0.3s;
+}
+
+
+.nav-hover::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#ffffff;
+    left:0;
+    bottom:-3px;
+    transition:0.3s;
+}
+
+.nav-hover:hover::after{
+    width:100%;
+}
+
+
+.nav-link:hover{
+    color:#ffd369 !important;
+}
